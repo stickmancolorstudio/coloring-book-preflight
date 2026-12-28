@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+demo-pages/
+report.html
+report.json
+report.csv
